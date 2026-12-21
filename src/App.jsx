@@ -208,7 +208,7 @@ export default function App() {
                   <small>{t.perMonth}</small>
                 </strong>
                 <span className="hero-card-note">
-                  {t.meals.b} · {t.meals.l} · {t.meals.d}
+                  {t.meals.b}, {t.meals.l.toLowerCase()} & {t.meals.d.toLowerCase()}
                 </span>
               </div>
             </div>
@@ -436,16 +436,16 @@ export default function App() {
             </div>
             <div className="rules">
               <h3>
-                {t.rulesTitle} · {t.whoName[who]}
+                {t.rulesTitle}: {t.whoName[who]}
               </h3>
-              <ol>
+              <ul>
                 {t.rules[who].map((r, i) => (
                   <li key={i}>
-                    <span aria-hidden="true">{i + 1}</span>
+                    <Check aria-hidden="true" strokeWidth={2.5} />
                     {r}
                   </li>
                 ))}
-              </ol>
+              </ul>
             </div>
           </div>
         </section>

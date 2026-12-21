@@ -11,7 +11,7 @@ export const LANGS = [
 export const T = {
   en: {
     brand: 'Padmavathiamma',
-    brandSub: 'Hostels for women & men · Saravanampatti',
+    brandSub: 'Women’s and men’s hostels, Saravanampatti',
     langLabel: 'Choose language',
     demo: 'Demo website · prices and photos are samples',
     sample: 'sample',
@@ -42,7 +42,7 @@ export const T = {
 
     branchesTitle: { women: 'Women’s hostel branches', men: 'Men’s hostel branches' },
     branchesNote: 'Tap a branch to see it on the map. One number for all branches.',
-    onGoogle: (r, n) => `${r}★ on Google · ${n} reviews`,
+    onGoogle: (r, n) => `${r}★ on Google (${n} reviews)`,
     directions: 'Directions',
     onMap: 'On the map',
     selected: 'Showing on map',
@@ -150,12 +150,12 @@ export const T = {
       { q: 'Is there a minimum stay?', a: 'No long lock-in. Please give one month notice before you leave.' },
     ],
 
-    footerNote: 'Separate hostels for women (W1–W5) and men (M1–M2) · Saravanampatti, Coimbatore',
+    footerNote: 'Separate hostels for women (W1–W5) and men (M1–M2) in Saravanampatti, Coimbatore',
   },
 
   ta: {
     brand: 'பத்மாவதியம்மா',
-    brandSub: 'மகளிர் & ஆண்கள் விடுதி · சரவணம்பட்டி',
+    brandSub: 'மகளிர் & ஆண்கள் விடுதி, சரவணம்பட்டி',
     langLabel: 'மொழியைத் தேர்ந்தெடுக்கவும்',
     demo: 'மாதிரி இணையதளம் · விலை, படங்கள் மாதிரி மட்டுமே',
     sample: 'மாதிரி',
@@ -186,7 +186,7 @@ export const T = {
 
     branchesTitle: { women: 'மகளிர் விடுதி கிளைகள்', men: 'ஆண்கள் விடுதி கிளைகள்' },
     branchesNote: 'வரைபடத்தில் பார்க்க ஒரு கிளையைத் தொடுங்கள். எல்லா கிளைகளுக்கும் ஒரே எண்.',
-    onGoogle: (r, n) => `கூகுளில் ${r}★ · ${n} விமர்சனங்கள்`,
+    onGoogle: (r, n) => `கூகுளில் ${r}★ (${n} விமர்சனங்கள்)`,
     directions: 'வழி காட்டு',
     onMap: 'வரைபடத்தில்',
     selected: 'வரைபடத்தில் காட்டப்படுகிறது',
@@ -294,7 +294,7 @@ export const T = {
       { q: 'குறைந்தபட்சம் எத்தனை மாதம் தங்க வேண்டும்?', a: 'நீண்ட கட்டாயம் இல்லை. செல்வதற்கு ஒரு மாதம் முன் சொன்னால் போதும்.' },
     ],
 
-    footerNote: 'மகளிர் (W1–W5) மற்றும் ஆண்கள் (M1–M2) தனித்தனி விடுதிகள் · சரவணம்பட்டி, கோயம்புத்தூர்',
+    footerNote: 'மகளிர் (W1–W5) மற்றும் ஆண்கள் (M1–M2) தனித்தனி விடுதிகள், சரவணம்பட்டி, கோயம்புத்தூர்',
   },
 }
 

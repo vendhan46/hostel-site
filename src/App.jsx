@@ -17,6 +17,7 @@ const todayIndex = () => (new Date().getDay() + 6) % 7 /* Monday = 0 */
 const FAC_ICON = { UtensilsCrossed, Wifi, Droplets, ShowerHead, Zap, Cctv, WashingMachine, Sparkles, Bike, BedDouble }
 const KIND_ICON = { work: Briefcase, study: GraduationCap, daily: ShoppingBag }
 const WHO = ['women', 'men']
+const MIN_RENT = Math.min(...ROOMS.map((r) => r.rent))
 
 function stored(key, allowed, fallback) {
   try {
@@ -184,13 +185,24 @@ export default function App() {
               <p className="choose-label">{t.choose}</p>
               <div className="choose">
                 {WHO.map((w) => (
-                  <button key={w} type="button" className={`choose-card choose-${w} ${who === w ? 'is-on' : ''}`} onClick={() => pickWho(w, true)}>
+                  <button
+                    key={w}
+                    type="button"
+                    className={`choose-card choose-${w} ${who === w ? 'is-on' : ''}`}
+                    aria-pressed={who === w}
+                    onClick={() => pickWho(w, true)}
+                  >
                     <span className="choose-top">
-                      <Building2 size={26} aria-hidden="true" />
+                      <span className="choose-icon">
+                        <Building2 size={22} aria-hidden="true" />
+                      </span>
                       <span className="choose-codes">{codes(w)}</span>
                     </span>
                     <strong>{t.whoName[w]}</strong>
                     <span className="choose-for">{t.whoFor[w]}</span>
+                    <span className="choose-from">
+                      {t.fromRent(rupee(MIN_RENT))} <small>{t.perMonth}</small>
+                    </span>
                     <span className="choose-go">
                       {t.branchCount(countOf(w))} <ArrowRight size={18} aria-hidden="true" />
                     </span>
@@ -606,7 +618,7 @@ export default function App() {
         <a className="mb-call" href={`tel:${PHONE_TEL}`}>
           <Phone size={22} aria-hidden="true" /> {t.call}
         </a>
-        <a className="mb-wa" href={whatsappLink(t.waRoom(who, ROOMS[1].beds))} target="_blank" rel="noopener noreferrer">
+        <a className="mb-wa" href={whatsappLink(t.waRoom(who, ROOMS.find((r) => r.popular).beds))} target="_blank" rel="noopener noreferrer">
           <WhatsAppIcon size={22} /> {t.whatsapp}
         </a>
       </div>

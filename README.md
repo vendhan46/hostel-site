@@ -47,3 +47,20 @@ Deploys to GitHub Pages with the included workflow (`.github/workflows/deploy.ym
   and joining month. There is no backend to run and no monthly cost apart from hosting, which is free on GitHub Pages.
 
 Photos are Unsplash stock images (free licence), used only as placeholders until the owner's photos are added.
+
+## Design
+
+- **Look:** lotus-leaf green (`#1E5245`) is the brand. The page takes a second colour from the hostel being viewed:
+  lotus rose (`#9B3B5E`) for women, indigo (`#2D4B78`) for men. It tints the switch, branch codes, map label and
+  room icons, so you can always see which hostel you are reading about.
+- **Type:** Noto Serif Tamil for headings (one calm, established voice in English and Tamil), Mukta Malar for
+  reading text. Base size 18px.
+- **UX laws applied:**
+  - *Hick's law:* the first decision is one binary choice (women's / men's), shown as two large cards with branch
+    codes, branch count and starting rent.
+  - *Fitts's law:* all tap targets are at least 48px, and the main ones are 56px or more. Branch Call/Directions
+    buttons are full-width on phones. The Call / WhatsApp bar sits on the bottom screen edge.
+  - *Visual hierarchy (one primary per area):* Call is a filled green button. WhatsApp is filled only where it is
+    the main action (the visit form, the most-chosen room) and outlined everywhere else.
+  - *Proximity / common region:* rent, what is included and the ask button share one card. The day's three meals
+    share one panel. Each branch is one card with its own actions.
